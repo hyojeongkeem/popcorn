@@ -1,0 +1,8 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#e9d8b8"><title>Popcorn</title><link rel="stylesheet" href="./style.css?v=4"></head>
+<body><main><video id="video" playsinline autoplay muted></video><canvas id="stage" aria-label="카메라 팝콘 만들기"></canvas>
+<section id="intro"><div class="opening"><div class="brand">POPCORN<span>.</span></div><button id="start">시작</button></div></section>
+<div class="top" id="tools" hidden><button id="help" aria-label="사용 방법" title="사용 방법">?</button><button id="reset" aria-label="새로 만들기" title="새로 만들기">↻</button><button id="flip" aria-label="카메라 전환" title="카메라 전환"><span class="flipicon">↔</span></button></div>
+<button id="capture" class="capture" hidden aria-label="사진 촬영"><i></i></button><div id="notice" role="status" hidden></div><div id="flash"></div>
+<dialog id="manual"><h2>팝콘 만들기</h2><p>알갱이 근처에서 손바닥을 펼쳤다가 주먹을 쥐면 여러 개를 잡을 수 있어요. 주먹을 쥔 채 통 위로 이동하고 손을 펼치면 팝콘이 터져요.</p><p>통이 가득 차면 영화관 조명이 어두워져요. 안경은 자동으로 씌워져요. 펼친 손으로 눈앞을 쓸면 안경을 벗거나 다시 쓸 수 있어요. 통 윗부분의 팝콘을 주먹이나 엄지·검지로 집어 입으로 가져가 보세요. 통의 줄무늬 몸통을 주먹으로 잡으면 들 수 있고, 손을 펴면 내려놓아요.</p><p>카메라 영상은 기기에서만 처리됩니다.</p><button id="closeHelp">닫기</button></dialog>
+<dialog id="photo"><img id="picture" alt="촬영한 사진"><div class="actions"><button id="closePhoto">닫기</button><button id="savePhoto">저장 / 공유</button></div></dialog>
+</main><script type="module" src="./app.mjs?v=8"></script></body></html>

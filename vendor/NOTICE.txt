@@ -1,0 +1,2 @@
+MediaPipe Tasks Vision 0.10.22-rc.20250304, copyright Google LLC and contributors, Apache-2.0. https://github.com/google-ai-edge/mediapipe
+Hand Landmarker and Face Landmarker model bundles (float16 v1) distributed by Google MediaPipe. https://developers.google.com/edge/mediapipe/solutions/vision
